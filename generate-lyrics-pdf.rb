@@ -9,7 +9,7 @@ require_relative 'lib/mecab_controller'
 # and translation on the right.
 
 def bracket_to_ruby_latex(text)
-  text.gsub(/([\u4E00-\u9FFF\u3400-\u4DBF]+)\[([^\]]+)\]/) do
+  text.gsub(/([\u4E00-\u9FFF\u3400-\u4DBF\u3005]+)\[([^\]]+)\]/) do
     kanji = $1
     reading = $2
     "\\ruby{#{kanji}}{#{reading}}"
