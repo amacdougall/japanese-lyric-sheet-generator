@@ -9,6 +9,12 @@ right, in landscape US Letter orientation.
 - **Ruby** (3.0+)
 - **XeLaTeX** — PDF compilation
 
+## Example Output
+
+<img width="1191" height="923" alt="image" src="https://github.com/user-attachments/assets/2b1c9c3e-55fe-4afc-a2cf-8ec887346a36" />
+
+PDF: [lyrics-side-by-side-furigana.pdf](https://github.com/user-attachments/files/26326179/lyrics-side-by-side-furigana.pdf)
+
 ### Installing XeLaTeX on macOS
 
 Full distribution:
