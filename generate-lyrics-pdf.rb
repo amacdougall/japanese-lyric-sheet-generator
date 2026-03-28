@@ -101,7 +101,7 @@ ROW_STRETCH        = 0.2       # Table row height multiplier (< 1.0 = tighter)
 
 def latex_header
   <<~LATEX
-    \\documentclass[11pt,a4paper,landscape]{article}
+    \\documentclass[11pt,letterpaper,landscape]{article}
     \\usepackage{fontspec}
     \\usepackage{geometry}
     \\usepackage{longtable}

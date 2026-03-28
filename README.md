@@ -2,7 +2,7 @@
 
 Generates side-by-side PDF lyric sheets from YAML source files using XeLaTeX.
 Japanese original text with furigana on the left, English translation on the
-right, in landscape A4 orientation.
+right, in landscape US Letter orientation.
 
 ## Dependencies
 
